@@ -69,7 +69,9 @@ The project is built by a single founder who is not a professional developer, to
 
 ## Screenshots
 
-_Coming soon._
+Start screen of the current development build on macOS (the app is in German for now):
+
+<img src="screenshots/start.png" alt="Battery-Check start screen with the button 'Batterie prüfen' (check battery) and a three-step guide" width="600">
 
 ## Contact
 
